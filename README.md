@@ -2,7 +2,7 @@
 
 # Snow Crash
 
-![Preview](preview.png)
+![Preview](https://github.com/sousampere/42_snow-crash/blob/main/preview.png?raw=true)
 
 > A cybersecurity project from the 42 curriculum: a deliberately vulnerable
 > virtual machine to be broken, one account at a time.
